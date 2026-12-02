@@ -16,6 +16,13 @@
         Data about the planets of our solar system (Planetary facts taken from
         <a href="http://nssdc.gsfc.nasa.gov/planetary/factsheet/">Nasa's Planetary Fact Sheet - Metric</a>).
       </caption>
+      <!-- Brief step 7: a black border around the planet name column only. -->
+      <!-- The table is 12 columns wide. Columns 1 and 2 hold the groups, column 3 the names, columns 4 to 12 the data. -->
+      <colgroup>
+        <col span="2" />
+        <col class="column-border" />
+        <col span="9" />
+      </colgroup>
       <thead>
         <!-- Brief step 3: one row holding every column header. -->
         <!-- The first cell is blank and spans two columns, because the planet groups below take up to two columns of their own. -->
