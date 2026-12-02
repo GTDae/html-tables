@@ -67,3 +67,13 @@ tfoot td {
 tfoot .number {
   color: #3dff8f;
 }
+
+/* Used by the index page at the top of the repo. */
+h2 {
+  margin-top: 32px;
+  font-size: 1rem;
+}
+
+li {
+  margin-bottom: 8px;
+}
