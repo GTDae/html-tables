@@ -34,3 +34,13 @@ tr:nth-child(odd) td {
 caption {
   padding: 10px;
 }
+
+/* Added for the spending record. One short rule each, possible only because the table has sections. */
+tbody {
+  font-size: 95%;
+  font-style: italic;
+}
+
+tfoot {
+  font-weight: bold;
+}
