@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title>School language timetable</title>
+    <link href="timetable.css" rel="stylesheet" type="text/css">
+  </head>
+  <body>
+    <h1>School language timetable</h1>
+
+    <table>
+      <!-- colgroup comes first inside the table. Each col stands for one column, or several with span, counted from the left. -->
+      <!-- A class on a col styles that whole column without touching every cell in it. -->
+      <colgroup>
+        <!-- The row labels and Monday, left plain. -->
+        <col span="2" />
+        <!-- Tuesday. -->
+        <col class="column-background" />
+        <!-- Wednesday. -->
+        <col class="column-fixed-width" />
+        <!-- Thursday. -->
+        <col class="column-background" />
+        <!-- Friday. -->
+        <col class="column-background-border" />
+        <!-- Saturday and Sunday. -->
+        <col span="2" class="column-fixed-width" />
+      </colgroup>
+      <tr>
+        <td>&nbsp;</td>
+        <th>Mon</th>
+        <th>Tues</th>
+        <th>Wed</th>
+        <th>Thurs</th>
+        <th>Fri</th>
+        <th>Sat</th>
+        <th>Sun</th>
+      </tr>
+      <tr>
+        <th>1st period</th>
+        <td>English</td>
+        <td>&nbsp;</td>
+        <td>&nbsp;</td>
+        <td>German</td>
+        <td>Dutch</td>
+        <td>&nbsp;</td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <th>2nd period</th>
+        <td>English</td>
+        <td>English</td>
+        <td>&nbsp;</td>
+        <td>German</td>
+        <td>Dutch</td>
+        <td>&nbsp;</td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <th>3rd period</th>
+        <td>&nbsp;</td>
+        <td>German</td>
+        <td>&nbsp;</td>
+        <td>German</td>
+        <td>Dutch</td>
+        <td>&nbsp;</td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <th>4th period</th>
+        <td>&nbsp;</td>
+        <td>English</td>
+        <td>&nbsp;</td>
+        <td>English</td>
+        <td>Dutch</td>
+        <td>&nbsp;</td>
+        <td>&nbsp;</td>
+      </tr>
+    </table>
+  </body>
+</html>
