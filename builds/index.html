@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Odin Project builds</title>
+    <link href="style.css" rel="stylesheet">
+  </head>
+  <body>
+    <h1>My Odin Project builds</h1>
+
+    <!-- My own table, using every feature from the lesson on real data. -->
+    <table>
+      <caption>
+        Every repo I built from scratch in The Odin Project, with commit counts taken from the Git history on 2 December 2026.
+        Forked exercise repos are left out, and so is this repo, because its own count is still growing.
+      </caption>
+
+      <!-- Six columns: two for the groups, then build, lesson, commits and live site. Only the commits column is styled. -->
+      <colgroup>
+        <col span="4">
+        <col class="commits-column">
+        <col>
+      </colgroup>
+
+      <thead>
+        <tr>
+          <td colspan="2"></td>
+          <th scope="col">Build</th>
+          <th scope="col">Lesson</th>
+          <th scope="col">Commits</th>
+          <th scope="col">Live site</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <th rowspan="9" scope="rowgroup">Foundations</th>
+          <th rowspan="5" scope="rowgroup">Projects</th>
+          <th scope="row"><a href="https://github.com/GTDae/odin-recipes">odin-recipes</a></th>
+          <td>Project: Recipes</td>
+          <td class="number">8</td>
+          <td><a href="https://gtdae.github.io/odin-recipes/">Live site</a></td>
+        </tr>
+        <tr>
+          <th scope="row"><a href="https://github.com/GTDae/odin-landing-page">odin-landing-page</a></th>
+          <td>Project: Landing Page</td>
+          <td class="number">1</td>
+          <td><a href="https://gtdae.github.io/odin-landing-page/">Live site</a></td>
+        </tr>
+        <tr>
+          <th scope="row"><a href="https://github.com/GTDae/rock-paper-scissors">rock-paper-scissors</a></th>
+          <td>Project: Rock Paper Scissors</td>
+          <td class="number">17</td>
+          <td><a href="https://gtdae.github.io/rock-paper-scissors/">Live site</a></td>
+        </tr>
+        <tr>
+          <th scope="row"><a href="https://github.com/GTDae/etch-a-sketch">etch-a-sketch</a></th>
+          <td>Project: Etch-a-Sketch</td>
+          <td class="number">8</td>
+          <td><a href="https://gtdae.github.io/etch-a-sketch/">Live site</a></td>
+        </tr>
+        <tr>
+          <th scope="row"><a href="https://github.com/GTDae/calculator">calculator</a></th>
+          <td>Project: Calculator</td>
+          <td class="number">17</td>
+          <td><a href="https://gtdae.github.io/calculator/">Live site</a></td>
+        </tr>
+        <tr>
+          <th rowspan="4" scope="rowgroup">Lesson exercises</th>
+          <th scope="row"><a href="https://github.com/GTDae/problem-solving">problem-solving</a></th>
+          <td>Problem Solving</td>
+          <td class="number">5</td>
+          <td>Not published</td>
+        </tr>
+        <tr>
+          <th scope="row"><a href="https://github.com/GTDae/understanding-errors">understanding-errors</a></th>
+          <td>Understanding Errors</td>
+          <td class="number">5</td>
+          <td>Not published</td>
+        </tr>
+        <tr>
+          <th scope="row"><a href="https://github.com/GTDae/dom-manipulation">dom-manipulation</a></th>
+          <td>DOM Manipulation and Events</td>
+          <td class="number">10</td>
+          <td>Not published</td>
+        </tr>
+        <tr>
+          <th scope="row"><a href="https://github.com/GTDae/object-basics">object-basics</a></th>
+          <td>Object Basics</td>
+          <td class="number">6</td>
+          <td>Not published</td>
+        </tr>
+        <!-- One build so far and no subgroup, so this heading fills both group columns. The same shape as Dwarf planets. -->
+        <tr>
+          <th colspan="2" scope="rowgroup">Full Stack JavaScript</th>
+          <th scope="row"><a href="https://github.com/GTDae/svg-practice">svg-practice</a></th>
+          <td>SVG</td>
+          <td class="number">10</td>
+          <td>Not published</td>
+        </tr>
+      </tbody>
+
+      <!-- The footer holds the total. Its heading spans the first four columns so the number lands under Commits. -->
+      <tfoot>
+        <tr>
+          <th colspan="4" scope="row">Total commits</th>
+          <td class="number">87</td>
+          <td></td>
+        </tr>
+      </tfoot>
+    </table>
+  </body>
+</html>

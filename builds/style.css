@@ -1,0 +1,69 @@
+/* My own table styles, in the GTHD colours. */
+body {
+  margin: 0;
+  padding: 32px 16px;
+  background: #060a0c;
+  color: #d8e6df;
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+}
+
+h1 {
+  color: #3dff8f;
+}
+
+a {
+  color: #3dff8f;
+}
+
+table {
+  border-collapse: collapse;
+  border: 2px solid #3dff8f;
+  font-size: 0.85rem;
+}
+
+caption {
+  max-width: 60ch;
+  padding: 0 0 16px;
+  color: #9fb3ab;
+  text-align: left;
+  line-height: 1.5;
+}
+
+th,
+td {
+  padding: 10px 16px;
+  border: 1px solid #1c2b2e;
+  text-align: left;
+}
+
+th {
+  background: #0d1517;
+}
+
+thead th {
+  color: #3dff8f;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Numbers read best lined up on the right. */
+.number,
+thead th:nth-child(4) {
+  text-align: right;
+}
+
+/* A column style through col. It shows because the cells in this table have no background of their own. */
+.commits-column {
+  background: #10201b;
+}
+
+/* Possible in one rule each because the table has a tfoot. */
+tfoot th,
+tfoot td {
+  border-top: 2px solid #3dff8f;
+  font-weight: bold;
+}
+
+tfoot .number {
+  color: #3dff8f;
+}
