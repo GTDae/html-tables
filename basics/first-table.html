@@ -11,6 +11,12 @@
 
     <!-- Every table sits inside table tags. -->
     <table>
+      <!-- MDN's clash experiment. This col asks for a black border and a red background on the first two columns. -->
+      <!-- Only the border shows. Tables are painted in layers: table, then col, then tr, then th and td. -->
+      <!-- minimal-table.css gives every td a grey background, and a cell is painted over its column. -->
+      <colgroup>
+        <col span="2" style="border: 2px solid black; background-color: red" />
+      </colgroup>
       <!-- tr is a table row. Without it, every cell lands on one long row. -->
       <tr>
         <!-- td is table data, one cell. -->
